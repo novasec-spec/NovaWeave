@@ -46,3 +46,12 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Android / Kotlin build caches
+android/.kotlin/
+android/.gradle/
+android/local.properties
+*.jks
+*.keystore
+key.properties
+.env
